@@ -5,6 +5,7 @@ description: >-
   승인 없이 끝까지 자율 실행한다 — 머지는 하지 않는다(사람 몫). Use for
   /gh-flow:autopilot, "spec 부터 PR까지 자동으로", "stage-B 자동 실행",
   "autopilot 돌려", "내 승인 없이 끝까지 완수해". Stage-A(spec 작성)는 대상 아님.
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Edit, Write, Grep, Skill, Agent, TaskCreate, TaskUpdate, TaskList
 metadata:

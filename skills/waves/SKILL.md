@@ -8,6 +8,7 @@ description: >-
   open issue (planned on --track or an issue URL). Use for /gh-flow:waves, "이슈들 의존성 웨이브로 병렬 처리",
   "이슈를 다 처리해라", "백로그 0으로", "run these issues in parallel waves",
   "drain the backlog". A set of issues in dependency waves; one issue + its descendants is gh-flow:wave.
+disable-model-invocation: true
 license: MIT
 allowed-tools: Bash, Read, Grep, Skill, Agent
 compatibility:
